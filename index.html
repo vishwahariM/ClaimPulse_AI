@@ -1,0 +1,977 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClaimPulse — AI-Powered Insurance Claim Exception & Delay Resolution</title>
+    <meta name="description" content="ClaimPulse proactively identifies missing documents, evidence conflicts, and claim exceptions to prevent insurance claims from getting stuck.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="brand">
+                <span class="brand-logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" fill="url(#brand-grad)" stroke="#3b82f6" stroke-width="1.5" stroke-linejoin="round"/>
+                        <defs>
+                            <linearGradient id="brand-grad" x1="3" y1="2" x2="21" y2="22" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#3b82f6"/>
+                                <stop offset="1" stop-color="#00f2fe"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </span>
+                <div class="brand-text">
+                    <span class="brand-name">CLAIMPULSE</span>
+                    <span class="brand-tag">AI CLAIM ORCHESTRATION</span>
+                </div>
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#problem" class="nav-link">Why Us</a></li>
+                <li><a href="#solution" class="nav-link">Pipeline</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#demo" class="nav-link">AI Demo</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#newgenone" class="nav-link">Orchestration</a></li>
+                <li><a href="#track-claim" class="nav-link">Track Claim</a></li>
+                <li><a href="#officer-dashboard" class="nav-link officer-tab-link">Officer Dashboard</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#submit-claim" class="btn btn-primary nav-cta">Submit a Claim</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">AI-POWERED EXCEPTION ORCHESTRATION</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Don't Let Your<br>
+                        <span class="gradient-text">Claim Get Stuck.</span>
+                    </h1>
+                    <p class="hero-description">
+                        ClaimPulse uses AI to proactively identify missing information, detect evidence exceptions, and guide every insurance claim toward its next best action before delays happen.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#submit-claim" class="btn btn-primary btn-large">
+                            Submit a Claim
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                        <a href="#track-claim" class="btn btn-secondary btn-large">
+                            Track My Claim
+                        </a>
+                        <a href="#demo" class="btn btn-text">
+                            <span>See AI Engine Think</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+                        </a>
+                    </div>
+                    <div class="hero-thesis-quote">
+                        <span class="quote-mark">“</span>
+                        <p>Insurance claims should not just be processed — they should be kept from getting stuck.</p>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="floating-cards-wrapper">
+                        <div class="float-card card-readiness animate-float-slow">
+                            <div class="card-header-sm">
+                                <span class="card-icon blue-glow">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                                </span>
+                                <div>
+                                    <span class="card-title-sm">CLAIM READINESS</span>
+                                    <span class="card-sub-sm">AI Real-time Assessment</span>
+                                </div>
+                            </div>
+                            <div class="readiness-body">
+                                <div class="readiness-score">94%</div>
+                                <div class="readiness-bar">
+                                    <div class="readiness-fill" style="width: 94%;"></div>
+                                </div>
+                                <div class="readiness-status-tag">OPTIMAL ORCHESTRATION</div>
+                            </div>
+                        </div>
+
+                        <div class="float-card card-docs animate-float-medium">
+                            <div class="card-header-sm">
+                                <span class="card-icon text-accent">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                                </span>
+                                <span class="card-title-sm">DOCUMENT VERIFICATION</span>
+                            </div>
+                            <ul class="doc-check-list">
+                                <li class="doc-item checked">
+                                    <span class="check-icon">✓</span>
+                                    <span>Policy document verified</span>
+                                </li>
+                                <li class="doc-item checked">
+                                    <span class="check-icon">✓</span>
+                                    <span>Claim form verified</span>
+                                </li>
+                                <li class="doc-item warning">
+                                    <span class="warning-icon">⚠</span>
+                                    <span>Incident report missing</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="float-card card-recommendation animate-float-fast">
+                            <div class="card-label">AI RECOMMENDATION</div>
+                            <div class="card-rec-title">Request Additional Documents</div>
+                            <p class="card-rec-desc">Trigger automated customer notification for Incident Report scan.</p>
+                            <div class="rec-action-badge">NEXT BEST ACTION #04</div>
+                        </div>
+
+                        <div class="float-card card-risk animate-pulse-glow">
+                            <div class="risk-indicator-content">
+                                <span class="risk-label">RISK LEVEL</span>
+                                <span class="risk-badge badge-medium">MEDIUM</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust-strip">
+            <div class="container strip-grid">
+                <div class="strip-item">
+                    <span class="strip-num">01</span>
+                    <div class="strip-text">
+                        <strong>AI-ASSISTED</strong>
+                        <span>Claim Analysis</span>
+                    </div>
+                </div>
+                <div class="strip-item">
+                    <span class="strip-num">02</span>
+                    <div class="strip-text">
+                        <strong>MISSING INFO</strong>
+                        <span>Proactive Detection</span>
+                    </div>
+                </div>
+                <div class="strip-item">
+                    <span class="strip-num">03</span>
+                    <div class="strip-text">
+                        <strong>EXPLAINABLE</strong>
+                        <span>Exception Alerts</span>
+                    </div>
+                </div>
+                <div class="strip-item">
+                    <span class="strip-num">04</span>
+                    <div class="strip-text">
+                        <strong>NEXT-BEST</strong>
+                        <span>Action Routing</span>
+                    </div>
+                </div>
+                <div class="strip-item">
+                    <span class="strip-num">05</span>
+                    <div class="strip-text">
+                        <strong>HUMAN-IN-THE-LOOP</strong>
+                        <span>Orchestration</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="problem-section" id="problem">
+            <div class="container">
+                <div class="section-header-editorial">
+                    <span class="section-eyebrow">THE INDUSTRY FRICTION</span>
+                    <h2 class="section-title-lg">
+                        Claims don't fail.<br>
+                        <span class="highlight-underline">They get stuck.</span>
+                    </h2>
+                    <p class="section-lead">
+                        Insurance claims get delayed when documents are incomplete, information conflicts across submitted evidence, or cases require tedious manual verification.
+                    </p>
+                </div>
+
+                <div class="problem-grid">
+                    <div class="problem-card">
+                        <div class="problem-num">01</div>
+                        <h3 class="problem-title">Missing Documents</h3>
+                        <p class="problem-desc">
+                            Customers submit claims without realizing mandatory proofs are absent, leaving files waiting in silent queues for weeks before an officer notices.
+                        </p>
+                        <div class="problem-metric">
+                            <span class="metric-val">42%</span>
+                            <span class="metric-lbl">of claim delays caused by incomplete initial documentation.</span>
+                        </div>
+                    </div>
+
+                    <div class="problem-card">
+                        <div class="problem-num">02</div>
+                        <h3 class="problem-title">Conflicting Evidence</h3>
+                        <p class="problem-desc">
+                            Inconsistencies between hospital bills, incident dates, and policy limits trigger manual exceptions that sit unassigned in legacy backlogs.
+                        </p>
+                        <div class="problem-metric">
+                            <span class="metric-val">3.5x</span>
+                            <span class="metric-lbl">longer processing time when conflicting data is flagged late.</span>
+                        </div>
+                    </div>
+
+                    <div class="problem-card">
+                        <div class="problem-num">03</div>
+                        <h3 class="problem-title">Manual Verification</h3>
+                        <p class="problem-desc">
+                            Adjusters waste hours re-reading standard claim files instead of focusing high-value human expertise on complex fraud or high-risk exceptions.
+                        </p>
+                        <div class="problem-metric">
+                            <span class="metric-val">65%</span>
+                            <span class="metric-lbl">of routine reviewer time spent on simple checklist tasks.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="solution-section dark-theme" id="solution">
+            <div class="container">
+                <div class="section-header-editorial text-center">
+                    <span class="section-eyebrow eyebrow-cyan">THE CLAIMPULSE SOLUTION</span>
+                    <h2 class="section-title-lg text-white">
+                        ClaimPulse turns claim friction into action.
+                    </h2>
+                    <p class="section-lead text-dim max-w-700">
+                        Instead of waiting for a claim to become delayed, ClaimPulse identifies the evidence gap or inconsistency, explains the reason, recommends the next best action, and orchestrates the case to the right workflow.
+                    </p>
+                </div>
+
+                <div class="pipeline-wrapper">
+                    <div class="pipeline-title">LIVE AI CLAIM ORCHESTRATION PIPELINE</div>
+                    <div class="pipeline-flow">
+                        <div class="pipeline-node active-node">
+                            <div class="node-icon">📥</div>
+                            <div class="node-label">CLAIM INTAKE</div>
+                            <div class="node-sub">Multi-channel Submission</div>
+                        </div>
+
+                        <div class="pipeline-connector">
+                            <div class="connector-line"></div>
+                        </div>
+
+                        <div class="pipeline-node pulse-node">
+                            <div class="node-icon">🧠</div>
+                            <div class="node-label">AI ANALYSIS</div>
+                            <div class="node-sub">Document Understanding</div>
+                        </div>
+
+                        <div class="pipeline-connector">
+                            <div class="connector-line"></div>
+                        </div>
+
+                        <div class="pipeline-node">
+                            <div class="node-icon">⚡</div>
+                            <div class="node-label">EXCEPTION DETECTION</div>
+                            <div class="node-sub">Gap & Risk Flagging</div>
+                        </div>
+
+                        <div class="pipeline-connector">
+                            <div class="connector-line"></div>
+                        </div>
+
+                        <div class="pipeline-node highlight-node">
+                            <div class="node-icon">🎯</div>
+                            <div class="node-label">NEXT-BEST ACTION</div>
+                            <div class="node-sub">Automated Recommendation</div>
+                        </div>
+
+                        <div class="pipeline-connector">
+                            <div class="connector-line"></div>
+                        </div>
+
+                        <div class="pipeline-node">
+                            <div class="node-icon">🔀</div>
+                            <div class="node-label">INTELLIGENT ROUTING</div>
+                            <div class="node-sub">NewgenONE Orchestration</div>
+                        </div>
+
+                        <div class="pipeline-connector">
+                            <div class="connector-line"></div>
+                        </div>
+
+                        <div class="pipeline-node">
+                            <div class="node-icon">👤</div>
+                            <div class="node-label">HUMAN REVIEW</div>
+                            <div class="node-sub">Officer Dashboard</div>
+                        </div>
+
+                        <div class="pipeline-connector">
+                            <div class="connector-line"></div>
+                        </div>
+
+                        <div class="pipeline-node success-node">
+                            <div class="node-icon">✅</div>
+                            <div class="node-label">RESOLUTION</div>
+                            <div class="node-sub">Instant Settlement</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section" id="features">
+            <div class="container">
+                <div class="section-header-editorial">
+                    <span class="section-eyebrow">CAPABILITIES</span>
+                    <h2 class="section-title-lg">Built to prevent the delay.</h2>
+                    <p class="section-lead">
+                        Six core intelligence pillars designed to keep claims moving seamlessly from intake to final payout.
+                    </p>
+                </div>
+
+                <div class="features-asymmetric-grid">
+                    <div class="feature-card feat-large gradient-border">
+                        <div class="feat-badge">01</div>
+                        <h3 class="feat-title">AI Document Understanding</h3>
+                        <p class="feat-desc">
+                            Automatically parses submitted PDF invoices, discharge summaries, police FIRs, and vehicle photos to extract key data points without manual typing.
+                        </p>
+                        <div class="feat-preview-ui">
+                            <div class="ui-pill">✓ OCR Extracted: ₹85,000</div>
+                            <div class="ui-pill">✓ Incident Date: 2026-08-20</div>
+                            <div class="ui-pill">✓ Policy Matched: POL-984210</div>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feat-badge">02</div>
+                        <h3 class="feat-title">Exception Detection</h3>
+                        <p class="feat-desc">
+                            Flags missing mandatory attachments, contradictory date timelines, or monetary thresholds instantly upon submission.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feat-badge">03</div>
+                        <h3 class="feat-title">Explainable Alerts</h3>
+                        <p class="feat-desc">
+                            Clear plain-language explanations of why a claim requires attention, highlighting the exact missing evidence line item.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feat-badge">04</div>
+                        <h3 class="feat-title">Next-Best Action</h3>
+                        <p class="feat-desc">
+                            Recommends concrete operational decisions — e.g. "Request Additional Documents", "Escalate to Senior Officer", or "Approve Straight-Through".
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feat-badge">05</div>
+                        <h3 class="feat-title">Intelligent Routing</h3>
+                        <p class="feat-desc">
+                            Routes clean claims for fast approval while dispatching exception cases directly to specialized reviewers.
+                        </p>
+                    </div>
+
+                    <div class="feature-card feat-wide">
+                        <div class="feat-badge">06</div>
+                        <h3 class="feat-title">Dynamic Claim Readiness Index</h3>
+                        <p class="feat-desc">
+                            Calculates a real-time readiness score (0-100%) so both claimants and claims officers know exactly what is blocking approval.
+                        </p>
+                        <div class="readiness-meter-preview">
+                            <span>Readiness Score: <strong>88% (Complete)</strong></span>
+                            <div class="meter-bar"><div class="meter-fill" style="width: 88%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="demo-section" id="demo">
+            <div class="container">
+                <div class="section-header-editorial text-center">
+                    <span class="section-eyebrow">INTERACTIVE ENGINE SIMULATION</span>
+                    <h2 class="section-title-lg">See ClaimPulse think.</h2>
+                    <p class="section-lead max-w-700">
+                        Test our rule-based AI exception engine in real time. Watch how ClaimPulse evaluates claim data, detects missing evidence, assesses risk, and formulates the next best action.
+                    </p>
+                </div>
+
+                <div class="demo-card-wrapper glass-panel">
+                    <div class="demo-header-bar">
+                        <div class="demo-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="demo-title-tab">CLAIMPULSE AI DECISION ENGINE v2.4</div>
+                        <div class="demo-status-pill" id="demo-engine-status">READY FOR EXECUTION</div>
+                    </div>
+
+                    <div class="demo-body-grid">
+                        <div class="demo-input-panel">
+                            <h4 class="panel-subtitle">SAMPLE CLAIM PAYLOAD</h4>
+                            <div class="sample-claim-box">
+                                <div class="sample-row">
+                                    <span class="lbl">Customer:</span>
+                                    <span class="val" id="demo-cust-name">Rahul Kumar</span>
+                                </div>
+                                <div class="sample-row">
+                                    <span class="lbl">Policy No:</span>
+                                    <span class="val">POL-984210</span>
+                                </div>
+                                <div class="sample-row">
+                                    <span class="lbl">Claim Type:</span>
+                                    <span class="val" id="demo-claim-type">Health Insurance</span>
+                                </div>
+                                <div class="sample-row">
+                                    <span class="lbl">Claim Amount:</span>
+                                    <span class="val highlight-val" id="demo-claim-amt">₹85,000</span>
+                                </div>
+                                <div class="sample-row">
+                                    <span class="lbl">Submitted Docs:</span>
+                                    <span class="val">Medical Bill, ID Proof</span>
+                                </div>
+                                <div class="sample-row">
+                                    <span class="lbl">Status:</span>
+                                    <span class="val text-warning">Pending Review</span>
+                                </div>
+                            </div>
+
+                            <button type="button" class="btn btn-accent btn-block" id="btn-run-demo">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                Run AI Analysis Engine
+                            </button>
+                        </div>
+
+                        <div class="demo-output-panel">
+                            <h4 class="panel-subtitle">LIVE ENGINE EXECUTION STREAM</h4>
+                            
+                            <div class="analysis-steps-list" id="demo-steps-container">
+                                <div class="step-item step-idle">
+                                    <span class="step-icon">⏱</span>
+                                    <div class="step-content">
+                                        <div class="step-title">Waiting to start analysis...</div>
+                                        <div class="step-desc">Click "Run AI Analysis Engine" to trigger logic evaluation.</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="demo-result-box hidden" id="demo-result-box">
+                                <div class="res-row">
+                                    <span>DOCUMENTS VERIFICATION:</span>
+                                    <strong class="text-warning">2 / 3 VERIFIED (1 MISSING)</strong>
+                                </div>
+                                <div class="res-row">
+                                    <span>CALCULATED RISK SCORE:</span>
+                                    <strong class="risk-tag badge-medium">20 PTS (MEDIUM RISK)</strong>
+                                </div>
+                                <div class="res-row">
+                                    <span>DETECTED EXCEPTION:</span>
+                                    <span class="text-danger">Discharge Summary document missing</span>
+                                </div>
+                                <div class="res-highlight">
+                                    <span class="res-lbl">AI RECOMMENDATION & NEXT BEST ACTION:</span>
+                                    <div class="res-rec-val">Request Additional Documents</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-section" id="how-it-works">
+            <div class="container">
+                <div class="section-header-editorial">
+                    <span class="section-eyebrow">WORKFLOW JOURNEY</span>
+                    <h2 class="section-title-lg">How ClaimPulse Works</h2>
+                    <p class="section-lead">
+                        An end-to-end 8-stage intelligent journey from initial claim creation to instant settlement.
+                    </p>
+                </div>
+
+                <div class="journey-timeline">
+                    <div class="journey-step">
+                        <div class="step-number">01</div>
+                        <div class="step-body">
+                            <h4>Claim Submission</h4>
+                            <p>Claimant or agent submits policy details, claim type, amount, and initial documents.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-step">
+                        <div class="step-number">02</div>
+                        <div class="step-body">
+                            <h4>AI Document Analysis</h4>
+                            <p>Intelligent OCR extracts metadata and categorizes uploaded proofs automatically.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-step">
+                        <div class="step-number">03</div>
+                        <div class="step-body">
+                            <h4>Missing / Conflict Detection</h4>
+                            <p>Engine cross-references required document checklists and identifies missing evidence.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-step">
+                        <div class="step-number">04</div>
+                        <div class="step-body">
+                            <h4>Reason & Readiness Index</h4>
+                            <p>Generates plain-language explainability log and computes overall completion score.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-step">
+                        <div class="step-number">05</div>
+                        <div class="step-body">
+                            <h4>Next-Best Action</h4>
+                            <p>Determines optimal resolution path (e.g. requesting docs vs officer escalation).</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-step">
+                        <div class="step-number">06</div>
+                        <div class="step-body">
+                            <h4>NewgenONE Routing</h4>
+                            <p>Dispatches tasks seamlessly into enterprise workflow queues for execution.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-step">
+                        <div class="step-number">07</div>
+                        <div class="step-body">
+                            <h4>Human Review</h4>
+                            <p>Claims officers review flagged exceptions with complete AI context on Officer Dashboard.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-step">
+                        <div class="step-number">08</div>
+                        <div class="step-body">
+                            <h4>Resolution & Update</h4>
+                            <p>Final decision logged, customer notified instantly, and payout orchestrated.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newgen-section dark-theme" id="newgenone">
+            <div class="container">
+                <div class="section-header-editorial text-center">
+                    <span class="section-eyebrow eyebrow-cyan">ENTERPRISE INTEGRATION ARCHITECTURE</span>
+                    <h2 class="section-title-lg text-white">Designed for Intelligent Orchestration</h2>
+                    <p class="section-lead text-dim max-w-700">
+                        ClaimPulse AI acts as the intelligence layer sitting atop enterprise platforms like <strong>NewgenONE</strong> to automate intake, task assignment, routing, and audit compliance.
+                    </p>
+                </div>
+
+                <div class="arch-diagram-card glass-panel">
+                    <div class="arch-flow-grid">
+                        <div class="arch-box ai-box">
+                            <span class="box-tag">AI INTELLIGENCE LAYER</span>
+                            <h3>CLAIMPULSE AI ENGINE</h3>
+                            <ul class="arch-list">
+                                <li>🧠 Document Understanding</li>
+                                <li>⚡ Exception Detection</li>
+                                <li>🎯 Next-Best Action Rules</li>
+                            </ul>
+                        </div>
+
+                        <div class="arch-arrow">
+                            <span>API EVENT STREAM</span>
+                            <div class="arrow-line">➔</div>
+                        </div>
+
+                        <div class="arch-box enterprise-box">
+                            <span class="box-tag">WORKFLOW ORCHESTRATION LAYER</span>
+                            <h3>NEWGENONE PLATFORM</h3>
+                            <div class="orchestration-tags">
+                                <span class="tag-pill">Claim Intake</span>
+                                <span class="tag-pill">Case Creation</span>
+                                <span class="tag-pill">Task Assignment</span>
+                                <span class="tag-pill">Intelligent Routing</span>
+                                <span class="tag-pill">Exception Handling</span>
+                                <span class="tag-pill">Audit Trail</span>
+                            </div>
+                        </div>
+
+                        <div class="arch-arrow">
+                            <span>ORCHESTRATED WORKFLOW</span>
+                            <div class="arrow-line">➔</div>
+                        </div>
+
+                        <div class="arch-box human-box">
+                            <span class="box-tag">DECISION & EXECUTION</span>
+                            <h3>HUMAN & SYSTEM RESOLUTION</h3>
+                            <ul class="arch-list">
+                                <li>👤 Claims Officer Approval</li>
+                                <li>💳 Instant Claims Settlement</li>
+                                <li>📲 Customer SMS & Email Sync</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="submit-section" id="submit-claim">
+            <div class="container">
+                <div class="section-header-editorial">
+                    <span class="section-eyebrow">LIVE CLAIM PORTAL</span>
+                    <h2 class="section-title-lg">Submit a New Claim</h2>
+                    <p class="section-lead">
+                        Enter claim details to experience live AI analysis, risk calculation, missing document detection, and instant database submission.
+                    </p>
+                </div>
+
+                <div class="claim-form-layout glass-panel">
+                    <form id="claim-submission-form" class="claim-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="customer_name">Customer Full Name *</label>
+                                <input type="text" id="customer_name" name="customer_name" placeholder="e.g. Ramesh Varma" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="policy_number">Policy Number *</label>
+                                <input type="text" id="policy_number" name="policy_number" placeholder="e.g. POL-882310" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="claim_type">Claim Category *</label>
+                                <select id="claim_type" name="claim_type" required>
+                                    <option value="Health Insurance">Health Insurance</option>
+                                    <option value="Vehicle Insurance">Vehicle Insurance</option>
+                                    <option value="Travel Insurance">Travel Insurance</option>
+                                    <option value="Property Insurance">Property Insurance</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="claim_amount">Claim Amount (₹) *</label>
+                                <input type="number" id="claim_amount" name="claim_amount" placeholder="e.g. 75000" min="1000" step="500" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="incident_date">Incident Date *</label>
+                                <input type="date" id="incident_date" name="incident_date" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact_number">Contact Phone Number *</label>
+                                <input type="tel" id="contact_number" name="contact_number" placeholder="e.g. +91 98765 43210" required>
+                            </div>
+                        </div>
+
+                        <div class="doc-selector-group">
+                            <label class="group-label">Select Attached Documents for Verification:</label>
+                            <div class="doc-checkboxes" id="dynamic-doc-checkboxes">
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-large btn-glow" id="btn-submit-claim">
+                                <span class="btn-text-default">Analyze & Submit Claim</span>
+                                <span class="btn-text-loading hidden">Processing AI Engine...</span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <div class="submit-result-card hidden" id="submit-result-card">
+                        <div class="result-header">
+                            <span class="success-icon">🎉</span>
+                            <div>
+                                <h3>CLAIM SUBMITTED & ORCHESTRATED</h3>
+                                <p>Claim Reference ID: <strong id="res-claim-id">#CP-00105</strong></p>
+                            </div>
+                        </div>
+                        <div class="result-grid">
+                            <div class="res-item">
+                                <span class="lbl">Assessed Risk:</span>
+                                <span class="val" id="res-risk-badge">MEDIUM</span>
+                            </div>
+                            <div class="res-item">
+                                <span class="lbl">Risk Score:</span>
+                                <span class="val" id="res-risk-score">25 pts</span>
+                            </div>
+                            <div class="res-item">
+                                <span class="lbl">AI Recommendation:</span>
+                                <span class="val highlight" id="res-recommendation">Request Additional Documents</span>
+                            </div>
+                            <div class="res-item span-full">
+                                <span class="lbl">Engine Findings:</span>
+                                <ul class="findings-list" id="res-findings-list">
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="result-footer">
+                            <button type="button" class="btn btn-secondary" id="btn-track-new-claim">Track This Claim Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="track-section" id="track-claim">
+            <div class="container">
+                <div class="section-header-editorial text-center">
+                    <span class="section-eyebrow">REAL-TIME TRANSPARENCY</span>
+                    <h2 class="section-title-lg">Track Your Claim</h2>
+                    <p class="section-lead max-w-700">
+                        Enter your Claim ID to view real-time stage progression, AI risk score, missing evidence requirements, and officer recommendations.
+                    </p>
+                </div>
+
+                <div class="track-search-box">
+                    <div class="input-with-btn">
+                        <input type="text" id="track-input" placeholder="Enter Claim ID (e.g. #CP-101 or 101)" value="#CP-101">
+                        <button type="button" class="btn btn-primary" id="btn-search-claim">Track Claim</button>
+                    </div>
+                    <div class="quick-examples">
+                        <span>Sample IDs: </span>
+                        <button type="button" class="chip-btn" data-id="101">#CP-101 (Rahul)</button>
+                        <button type="button" class="chip-btn" data-id="102">#CP-102 (Ananya)</button>
+                        <button type="button" class="chip-btn" data-id="103">#CP-103 (Vikram)</button>
+                    </div>
+                </div>
+
+                <div class="track-display-panel glass-panel hidden" id="track-display-panel">
+                    <div class="track-header">
+                        <div>
+                            <span class="claim-tag-lg" id="track-claim-num">#CP-101</span>
+                            <h3 id="track-cust-name">Rahul Kumar</h3>
+                            <span class="track-meta" id="track-meta-info">Policy: POL-984210 • Health Insurance • ₹85,000</span>
+                        </div>
+                        <div class="track-badges">
+                            <span class="risk-badge" id="track-risk-badge">MEDIUM RISK</span>
+                            <span class="status-badge" id="track-status-badge">Pending</span>
+                        </div>
+                    </div>
+
+                    <div class="stage-timeline">
+                        <div class="stage-step" id="stage-submitted">
+                            <div class="stage-dot">1</div>
+                            <div class="stage-name">SUBMITTED</div>
+                        </div>
+                        <div class="stage-line"></div>
+                        <div class="stage-step" id="stage-analysis">
+                            <div class="stage-dot">2</div>
+                            <div class="stage-name">AI ANALYSIS</div>
+                        </div>
+                        <div class="stage-line"></div>
+                        <div class="stage-step" id="stage-verification">
+                            <div class="stage-dot">3</div>
+                            <div class="stage-name">DOCUMENT CHECK</div>
+                        </div>
+                        <div class="stage-line"></div>
+                        <div class="stage-step" id="stage-officer">
+                            <div class="stage-dot">4</div>
+                            <div class="stage-name">OFFICER DECISION</div>
+                        </div>
+                        <div class="stage-line"></div>
+                        <div class="stage-step" id="stage-resolution">
+                            <div class="stage-dot">5</div>
+                            <div class="stage-name">RESOLUTION</div>
+                        </div>
+                    </div>
+
+                    <div class="track-details-grid">
+                        <div class="details-card">
+                            <h4>AI ENGINE RECOMMENDATION</h4>
+                            <p class="rec-highlight-box" id="track-ai-rec">Request Additional Documents</p>
+                        </div>
+
+                        <div class="details-card">
+                            <h4>VERIFICATION FINDINGS</h4>
+                            <ul class="track-findings-list" id="track-findings">
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="track-error-panel hidden" id="track-error-panel">
+                    <p class="error-msg">⚠️ Claim not found. Please verify the Claim ID and try again.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard-section" id="officer-dashboard">
+            <div class="container">
+                <div class="section-header-editorial">
+                    <span class="section-eyebrow">INTERNAL CLAIMS PORTAL</span>
+                    <h2 class="section-title-lg">Claims Officer Command Center</h2>
+                    <p class="section-lead">
+                        Review AI risk classifications, inspect missing evidence flags, and execute live status approvals.
+                    </p>
+                </div>
+
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <span class="metric-title">TOTAL CLAIMS</span>
+                        <span class="metric-number" id="dash-total-claims">0</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-title">PENDING REVIEW</span>
+                        <span class="metric-number text-warning" id="dash-pending-claims">0</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-title">APPROVED</span>
+                        <span class="metric-number text-success" id="dash-approved-claims">0</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-title">REJECTED / UNDER REVIEW</span>
+                        <span class="metric-number text-danger" id="dash-review-claims">0</span>
+                    </div>
+                </div>
+
+                <div class="dash-table-card glass-panel">
+                    <div class="table-header-tools">
+                        <h3>ACTIVE CLAIM ORCHESTRATION QUEUE</h3>
+                        <button type="button" class="btn btn-secondary btn-sm" id="btn-refresh-dash">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/></svg>
+                            Refresh Queue
+                        </button>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="claims-table">
+                            <thead>
+                                <tr>
+                                    <th>Claim ID</th>
+                                    <th>Customer</th>
+                                    <th>Category</th>
+                                    <th>Amount</th>
+                                    <th>Risk Level</th>
+                                    <th>AI Recommendation</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="dash-table-body">
+                                <tr>
+                                    <td colspan="8" class="text-center py-4">Loading active claim queue...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="impact-section dark-theme">
+            <div class="container">
+                <div class="section-header-editorial text-center">
+                    <span class="section-eyebrow eyebrow-cyan">MEASURABLE RESULTS</span>
+                    <h2 class="section-title-lg text-white">From claim processing to claim prevention.</h2>
+                </div>
+
+                <div class="impact-grid">
+                    <div class="impact-item">
+                        <div class="impact-number">70%</div>
+                        <div class="impact-label">Reduction in manual verification effort</div>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-number">5x</div>
+                        <div class="impact-label">Faster identification of claim exceptions</div>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-number">24/7</div>
+                        <div class="impact-label">Instant customer readiness & status clarity</div>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-number">100%</div>
+                        <div class="impact-label">Audit-ready explainable decision logs</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container text-center">
+                <div class="cta-card glass-panel">
+                    <h2 class="cta-title">Keep claims moving.</h2>
+                    <p class="cta-desc">Detect the exception. Explain the reason. Take the next best action.</p>
+                    <div class="cta-buttons">
+                        <a href="#submit-claim" class="btn btn-primary btn-large">Submit a Claim</a>
+                        <a href="#officer-dashboard" class="btn btn-secondary btn-large">Explore Officer Dashboard</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="brand-text">
+                    <span class="brand-name">CLAIMPULSE</span>
+                    <span class="brand-tag">AI CLAIM ORCHESTRATION</span>
+                </div>
+                <p class="footer-tagline">
+                    AI-Powered Insurance Claim Exception & Delay Resolution Platform. Built for zero-stuck orchestration.
+                </p>
+            </div>
+
+            <div class="footer-nav">
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#problem">Why Us</a></li>
+                        <li><a href="#solution">Pipeline</a></li>
+                        <li><a href="#features">Features</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Live Platform</h4>
+                    <ul>
+                        <li><a href="#demo">AI Demo Engine</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#submit-claim">Submit Claim</a></li>
+                        <li><a href="#track-claim">Track Claim</a></li>
+                        <li><a href="#officer-dashboard">Officer Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Orchestration</h4>
+                    <ul>
+                        <li><a href="#newgenone">NewgenONE Integration</a></li>
+                        <li><a href="#solution">Exception Prevention</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container flex-between">
+                <p>&copy; 2026 ClaimPulse Platform. All rights reserved.</p>
+                <p class="credit">Designed for Hackathon Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+```
